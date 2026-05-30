@@ -1,0 +1,1 @@
+import{j as o}from"./index-BHsKenkH.js";const e="/assets/logo-CFcbL_No.png";function a({className:s=""}){return o.jsx("a",{href:"#top",className:`inline-flex items-center ${s}`,children:o.jsx("img",{src:e,alt:"Innovative Academy",className:"h-10 md:h-12 w-auto"})})}export{a as L};
